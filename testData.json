@@ -1,0 +1,8 @@
+{
+   "username": "mukesh@gmail.com",
+   "password": "mukesh123",
+   "name": "Mukesh Kumar",
+   "interests": ["Java", "API", "Cypress"],
+   "gender": "Male",
+   "state": "Gujarat"
+}
